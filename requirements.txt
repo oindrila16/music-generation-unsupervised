@@ -1,0 +1,12 @@
+numpy
+torch
+torchvision
+torchaudio
+pretty_midi
+mido
+pypianoroll
+matplotlib
+tqdm
+scipy
+scikit-learn
+jupyter
